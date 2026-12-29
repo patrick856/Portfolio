@@ -206,7 +206,7 @@ a:hover span { transform: translate(2px,-2px); }
   .projects h2 { margin-bottom: 28px; }
 }
 @media (max-width: 560px) {
-  .masthead nav { font-size: .95rem; }
+  .masthead nav { font-size: clamp(.82rem, 3.8vw, .95rem); gap: 3.5vw; }
   h1 { font-size: 19vw; line-height: .94; margin: 26px 0; }
   h1 em { display: block; }
   .role { font-size: .66rem; gap: 12px; }
