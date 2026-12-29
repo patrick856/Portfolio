@@ -76,7 +76,7 @@ h1 { font-size: clamp(3rem, 9.4vw, 9.5rem); margin: 24px 0 20px; letter-spacing:
 .hero-links, .project-links { justify-content: center; gap: 12px 28px; flex-wrap: wrap; }
 .hero-links { margin-top: 38px; }
 .hero-links span, .project-links span { display: inline-block; transition: transform .25s; margin-left: 3px; }
-a:hover span { transform: translate(2px,-2px); }
+:is(.hero-links, .project-links) a:hover span { transform: translate(2px,-2px); }
 .button {
   display: inline-flex;
   justify-content: center;
@@ -157,6 +157,10 @@ a:hover span { transform: translate(2px,-2px); }
 .project-row::before { content: counter(work, decimal-leading-zero); font: italic 350 1.5rem/1 var(--serif); color: var(--green); }
 .project-row:hover, .project-row:focus-within { border-color: var(--green); }
 .project-title { font-size: clamp(1.9rem, 3.2vw, 2.85rem); margin: 10px 0 14px; }
+.demo-title { display: inline-block; position: relative; white-space: nowrap; }
+.demo-title:is(:hover, :focus-visible) { color: var(--green); text-decoration: none; }
+.demo-title.playing > .title-label { opacity: 0; }
+.demo-title .effect-copy { position: absolute; inset: 0; pointer-events: none; }
 .project-info .body-text { max-width: 60ch; }
 .project-links { justify-content: flex-start; margin-top: 16px; color: var(--green); }
 .project-links a, .contact-detail { padding: 4px 0; }
@@ -221,4 +225,8 @@ a:hover span { transform: translate(2px,-2px); }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
   * , *::before, *::after { transition: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-title.playing > .title-label { opacity: 1; }
+  .demo-title .effect-copy { display: none; }
 }
