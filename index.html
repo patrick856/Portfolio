@@ -45,7 +45,7 @@
             <div class="intro">
                 <p class="role">Frontend Developer</p>
                 <h1>Patrick <em>Marcus</em></h1>
-                <p class="tagline">I build websites that feel as good as they look.</p>
+                <p class="tagline">I get autistic centering a div</p>
                 <div class="hero-links">
                     <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
                     <a href="https://github.com/patrick856" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
@@ -57,15 +57,15 @@
 
         <section class="about" id="about">
             <div class="container">
+                <h2 class="section-title">Who I <em>am</em></h2>
                 <div class="about-grid">
                     <div class="about-text">
-                        <h2>Who I <em>am</em></h2>
-                        <p class="body-text" id="about-text1">I'm a computer science student at Hurghada University in Egypt. I turn Figma designs into accessible React and TypeScript interfaces and connect them to REST APIs.</p>
-                        <p class="body-text" id="about-text2">I've built client storefronts, published two npm libraries and worked on a pharmacy management system with my university team. At Travelanza, I review client documents and write Python scripts to automate document processing.</p>
+                        <p class="body-text" id="about-text1">I'm a frontend developer based in Egypt. I take designs from Figma to responsive websites in React and TypeScript. I like figuring out how a layout should change between a phone and a wide screen.</p>
+                        <p class="body-text" id="about-text2">I’m especially drawn to typography and motion. I published two npm libraries for animating text and built a playground for each one. One detail I care about is keeping the rest of a sentence still while a single word scrambles.</p>
                         <div class="about-facts">
-                            <p><strong>Focus</strong> React, TypeScript, JavaScript, Figma, REST APIs</p>
-                            <p><strong>Education</strong> B.Sc. Computer Science, expected 2028</p>
-                            <p><strong>Achievements</strong> ECPC 2025 finalist · EOI 2021 bronze medal</p>
+                            <p><strong>Frontend</strong> HTML, CSS, JavaScript, TypeScript, React</p>
+                            <p><strong>Design</strong> Figma, responsive layouts, accessible interactions</p>
+                            <p><strong>Open source</strong> <span><a href="https://words-in-motion-gold.vercel.app/" target="_blank" rel="noopener noreferrer">words-in-motion ↗</a> · <a href="https://unstable-text.vercel.app/" target="_blank" rel="noopener noreferrer">unstable-text ↗</a></span></p>
                         </div>
                         <div class="project-links">
                             <a href="Patrick-Marcus-Resume.pdf" download>Download resume (PDF) <span aria-hidden="true">↓</span></a>
@@ -81,13 +81,27 @@
         <section class="projects" id="projects">
 
             <div class="container">
-                <h2>Selected <em>work</em></h2>
+                <div class="work-head">
+                    <h2>Selected <em>work</em></h2>
+                    <button type="button" class="work-index" hidden aria-controls="work-list"><span aria-hidden="true">&larr;</span> Back to index</button>
+                    <div class="work-actions" hidden>
+                        <button type="button" aria-label="Previous project" data-step="-1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+                        <span class="work-count" aria-live="polite" aria-atomic="true"></span>
+                        <button type="button" aria-label="Next project" data-step="1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+                        <div class="work-skip">
+                            <a href="#about" aria-label="Skip projects and go up to About" title="Up to About"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+                            <a href="#contact" aria-label="Skip projects and go down to Contact" title="Down to Contact"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div id="work-list" hidden></div>
+                <div class="work-stage">
 
-                <article class="project-row">
+                <article class="project-row" data-preview="pharmacy.png">
                     <div class="project-info">
                         <p class="project-kind">University team project</p>
                         <h3 class="project-title">Pharmacy Management System</h3>
-                        <p class="body-text">Pharmacists can search the catalogue, manage prescriptions and process sales. Admins track inventory and sales through a separate dashboard. The search view shows how many comparisons the AVL tree makes.</p>
+                        <p class="body-text">Pharmacists can find medicines and fill prescriptions. Admins get a 14-day view of sales and can spot stock that’s running low. The search screen shows how many comparisons the AVL tree makes.</p>
                         <div class="project-links">
                             <a href="https://github.com/patrick856/Pharmacy-management-system" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                         </div>
@@ -100,13 +114,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="aura.webp">
                     <div class="project-info">
                         <p class="project-kind">Client website</p>
                         <h3 class="project-title">AURA</h3>
                         <p class="body-text">A home decor storefront where visitors can browse products, save a shortlist and send an inquiry. I carried the brand’s warm editorial style through to the mobile shopping experience.</p>
                         <div class="project-links">
-                            <a href="https://aura-youssef-aziz.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://aura-youssef-aziz.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/AURA--Youssef-Aziz" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -118,13 +132,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="words-in-motion.png">
                     <div class="project-info">
                         <p class="project-kind">Open-source library</p>
                         <h3 class="project-title"><a class="demo-title" data-library="words-in-motion" href="https://words-in-motion-gold.vercel.app/" target="_blank" rel="noopener noreferrer">words-in-motion</a></h3>
                         <p class="body-text">A typography library for scroll, cursor and looping effects with no dependencies. It respects reduced motion, preserves ARIA labels and supports server-side rendering.</p>
                         <div class="project-links">
-                            <a href="https://words-in-motion-gold.vercel.app/" target="_blank" rel="noopener noreferrer">Docs &amp; demos <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://words-in-motion-gold.vercel.app/" target="_blank" rel="noopener noreferrer">Docs &amp; demos <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/words-in-motion" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                             <a href="https://www.npmjs.com/package/words-in-motion" target="_blank" rel="noopener noreferrer">npm package <span aria-hidden="true">↗</span></a>
                         </div>
@@ -136,13 +150,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="unstable-text.png">
                     <div class="project-info">
                         <p class="project-kind">Open-source library</p>
                         <h3 class="project-title"><a class="demo-title" data-library="unstable-text" href="https://unstable-text.vercel.app/" target="_blank" rel="noopener noreferrer">unstable-text</a></h3>
                         <p class="body-text">A text-scramble library that keeps the layout steady and leaves links and form controls usable. Try the glitch effects on the demo page.</p>
                         <div class="project-links">
-                            <a href="https://unstable-text.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://unstable-text.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/unstable-text" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                             <a href="https://www.npmjs.com/package/unstable-text" target="_blank" rel="noopener noreferrer">npm package <span aria-hidden="true">↗</span></a>
                         </div>
@@ -154,13 +168,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="silentrose.webp">
                     <div class="project-info">
                         <p class="project-kind">Brand identity &amp; development</p>
                         <h3 class="project-title">SilentRose Studio</h3>
                         <p class="body-text">A responsive portfolio for a creative studio. I translated the brand identity from Figma into React and connected the inquiry form to Formspree.</p>
                         <div class="project-links">
-                            <a href="https://silent-rose-studio-website.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://silent-rose-studio-website.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/SilentRose.Studio_Website" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -172,13 +186,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="pleni.webp">
                     <div class="project-info">
                         <p class="project-kind">University design project</p>
                         <h3 class="project-title">PLENI Perfume</h3>
                         <p class="body-text">I led the design and development of a concept perfume brand, from the visual identity in Figma to the finished website.</p>
                         <div class="project-links">
-                            <a href="https://pleni-perfume.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://pleni-perfume.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/Pleni-Perfume-Brand" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -190,13 +204,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="travelanza.webp">
                     <div class="project-info">
                         <p class="project-kind">Travel agency website</p>
                         <h3 class="project-title">Travelanza</h3>
                         <p class="body-text">A travel agency site where visitors can explore services, read client feedback and contact the team. I also designed and built the agency’s separate Shopify store.</p>
                         <div class="project-links">
-                            <a href="https://travelanza-website.vercel.app/" target="_blank" rel="noopener noreferrer">Agency website <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://travelanza-website.vercel.app/" target="_blank" rel="noopener noreferrer">Agency website <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/Travelanza-Website" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -207,13 +221,13 @@
                     </div>
                 </article>
 
-                <article class="project-row">
+                <article class="project-row" data-preview="cloud.webp">
                     <div class="project-info">
                         <p class="project-kind">UI/UX &amp; development</p>
                         <h3 class="project-title">CLOUD Coffee</h3>
                         <p class="body-text">A specialty coffee website that brings the café’s atmosphere online and makes the menu easy to browse on a phone.</p>
                         <div class="project-links">
-                            <a href="https://cloud-psi-three.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                            <a data-live href="https://cloud-psi-three.vercel.app/" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
                             <a href="https://github.com/patrick856/CLOUD_Cafe_Website" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -224,16 +238,16 @@
                         <span>Figma</span>
                     </div>
                 </article>
-                <p class="all-work"><a href="https://github.com/patrick856?tab=repositories" target="_blank" rel="noopener noreferrer">Explore all repositories on GitHub ↗</a></p>
+                </div>
             </div>
         </section>
 
         <section class="contact" id="contact">
             <div class="container">
+                <h2 class="section-title">Get in <em>touch</em></h2>
                 <div class="contact-grid">
 
                 <div class="contact-form-side">
-                    <h2>Get in <em>touch</em></h2>
 
                     <form action="https://formspree.io/f/xeelwrzg" method="post" class="contact-form" id="contact-form">
 
