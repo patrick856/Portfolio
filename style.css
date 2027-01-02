@@ -90,7 +90,6 @@ em, i { color: var(--green); }
 .role { display: flex; justify-content: center; align-items: center; gap: 18px; letter-spacing: .23em; }
 .role::before, .role::after { content: ''; width: 42px; height: 1px; background: #92ac98; }
 h1 { font-size: clamp(3rem, 9.4vw, 9.5rem); margin: 24px 0 20px; letter-spacing: -.035em; word-spacing: .07em; }
-.tagline { font-size: clamp(1.1rem, 1.65vw, 1.48rem); color: var(--body); text-wrap: balance; }
 .hero-links, .project-links { justify-content: center; gap: 12px 28px; flex-wrap: wrap; }
 .hero-links { margin-top: 38px; }
 .hero-links span, .project-links span { display: inline-block; transition: transform .25s; margin-left: 3px; }
